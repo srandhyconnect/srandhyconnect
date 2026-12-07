@@ -1,13 +1,13 @@
 # Hi there, I'm Setiawan Randhy 👋
 
-**Pranata Komputer Ahli Pertama (PPPK)** — Department of Communication, Informatics, Statistics and Cryptography (Diskominfo), Hulu Sungai Tengah, Indonesia.
+**Pranata Komputer Ahli Pertama** — Department of Communication, Informatics, Statistics and Cryptography (Diskominfo), Hulu Sungai Tengah, Indonesia.
 
 I design and build digital government products: open-data portals, AI-assisted public data services, legal documentation systems, and mobile apps used by citizens every day.
 
 ## 🏆 Award-winning work
 
 **[OpenData HST](https://opendata.hstkab.go.id)** — Lead developer of the regency's public open-data portal and its Android & iOS apps (Google Play · App Store).
-Submitted as the *"One Data AI HST"* innovation, it won **🥈 2nd Best — Kalsel Innovation Award 2026** (South Kalimantan Province).
+Submitted as the *"One Data AI HST"* innovation, it won **[🥈 2nd Best — Kalsel Innovation Award 2026](https://kalsel.antaranews.com/berita/530229/inovasi-one-data-ai-hst-raih-terbaik-2-kalsel-innovation-award-2026)** (South Kalimantan Province).
 
 ## 🚀 Featured projects
 
